@@ -57,3 +57,6 @@ build/
 
 # Alembic
 alembic/versions/*_*.py
+
+# Claude Code
+.omc/
